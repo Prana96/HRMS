@@ -9,4 +9,5 @@ test('tc001 - login and logout', async ({page}) => {
     await obj.openApplication();
     await obj.login();
     //await obj.logout();
+    console.log("EXECUTION COMPLETED")
 });
